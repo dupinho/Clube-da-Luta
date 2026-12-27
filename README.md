@@ -22,8 +22,8 @@ Durante o desenvolvimento, utilizamos diferentes tecnologias e ferramentas para 
 - CSS3
 - JavaScript
 - JSX
-- Adobe Illustrator
-- Adobe Photoshop
+- Adobe Illustrator/VectorCraft/Affinity
+- Adobe Photoshop/PhotoCraft/Affinity
 
 O objetivo foi colocar em prática os conhecimentos adquiridos nas disciplinas, explorando conceitos de desenvolvimento web, design digital, criatividade e responsividade.
 
